@@ -1,0 +1,13 @@
+services:
+  dev:
+    image: debian:bookworm-slim
+    command: sleep infinity
+    volumes:
+      - ..:/workspace
+      - expected-home:/expected-home:ro
+
+volumes:
+  # A separate key leaves the Feature responsible for its own volume declaration.
+  expected-home:
+    name: devcontainer-home-dir
+    external: true

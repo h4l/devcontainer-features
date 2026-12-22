@@ -10,7 +10,8 @@
     {
       "source": "devcontainer-home-dir",
       "target": "/home/vscode",
-      "type": "volume"
+      "type": "volume",
+      "external": true
     }
   ],
   "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]

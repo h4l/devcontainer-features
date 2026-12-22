@@ -1,1 +1,11 @@
-{}
+{
+    "compose": {
+        "dockerComposeFile": "compose.yaml",
+        "service": "dev",
+        "workspaceFolder": "/workspace",
+        "initializeCommand": ["docker", "volume", "create", "devcontainer-home-dir"],
+        "features": {
+            "home-dir-volume": {}
+        }
+    }
+}
