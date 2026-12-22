@@ -53,6 +53,16 @@ This is intended to be used by an individual via their `dev.containers.defaultFe
 }
 ```
 
+#### Docker Compose
+
+The Dev Container CLI treats `devcontainer-home-dir` as an external volume so
+Compose projects share the same home directory. If your first dev container
+uses Compose, create the volume once on the Docker host before opening it.
+
+```sh
+docker volume create devcontainer-home-dir
+```
+
 ## Repo and Feature Structure
 
 This repo is based on [devcontainers/feature-starter](https://github.com/devcontainers/feature-starter). Each Feature has its own sub-folder, containing at least a `devcontainer-feature.json` and an entrypoint script `install.sh`.
